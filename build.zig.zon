@@ -1,0 +1,13 @@
+.{
+    .name = .channel,
+    .version = "0.0.1",
+    .fingerprint = 0xa2f98e47dcf16957,
+    .minimum_zig_version = "0.15.2",
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+        "LICENSE",
+        "README.md",
+    },
+}
